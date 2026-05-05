@@ -76,6 +76,26 @@ java EDA
 java EDA1
 ```
 
+## 💻 Ejemplo de código
+
+A continuación se muestra una implementación de una pila (stack) utilizando un arreglo:
+
+```java
+public void push(T elemento) {
+    if (top == datos.length - 1) {
+        throw new RuntimeException("La pila está llena");
+    }
+    datos[++top] = elemento;
+}
+
+public T pop() {
+    if (isEmpty()) {
+        throw new RuntimeException("La pila está vacía");
+    }
+    return datos[top--];
+}
+```
+
 🎯 Qué demuestra este proyecto
 Implementación desde cero de estructuras de datos
 Uso de interfaces (ADT)
